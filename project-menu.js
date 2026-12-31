@@ -1,3 +1,23 @@
+async function loadProjectMenuTitles() {
+  const items = document.querySelectorAll('.project-menu [data-portfolio-item-number]');
+  if (!items.length) return;
+
+  try {
+    const response = await fetch('project-captions.json', { cache: 'no-store' });
+    if (!response.ok) return;
+
+    const captions = await response.json();
+    const captionsByNumber = new Map(captions.map(caption => [String(caption.portfolioItemNumber), caption.header]));
+
+    items.forEach(item => {
+      const title = captionsByNumber.get(item.dataset.portfolioItemNumber);
+      if (title) item.textContent = title;
+    });
+  } catch {}
+}
+
+loadProjectMenuTitles();
+
 document.addEventListener('keydown', event => {
   if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
 
