@@ -1,0 +1,56 @@
+[
+  {
+    "portfolioItemNumber": 1,
+    "header": "Audiovisual Controller",
+    "category": "Standalone Software",
+    "description": "Fine-tune particles, lighting, and camera settings from a single interface."
+  },
+  {
+    "portfolioItemNumber": 2,
+    "header": "Unity to GLB Export Tool",
+    "category": "Plug-ins",
+    "description": "Export selected Unity assets to GLB directly from the editor."
+  },
+  {
+    "portfolioItemNumber": 3,
+    "header": "Intern Onboarding Dashboard",
+    "category": "Standalone Software",
+    "description": "Browse training videos and track onboarding progress in one place."
+  },
+  {
+    "portfolioItemNumber": 4,
+    "header": "Unreal Engine Scene Setup",
+    "category": "Scripts",
+    "description": "A scene-building workflow shown with a furnished 3D test scene."
+  },
+  {
+    "portfolioItemNumber": 5,
+    "header": "Maya Surface Attachment",
+    "category": "Scripts",
+    "description": "A Python scripting study in placing objects on a mesh in Maya."
+  },
+  {
+    "portfolioItemNumber": 6,
+    "header": "Procedural Wave Study",
+    "category": "Scripts",
+    "description": "A 3D experiment with repeating wave forms and surface movement."
+  },
+  {
+    "portfolioItemNumber": 7,
+    "header": "Tile Me Maya Plug-in",
+    "category": "Plug-ins",
+    "description": "A Python plug-in for working with tiled materials in Maya."
+  },
+  {
+    "portfolioItemNumber": 8,
+    "header": "UE5 Assets Cleaner",
+    "category": "Plug-ins",
+    "description": "Find and remove unused assets from an Unreal Engine 5 project by asset type."
+  },
+  {
+    "portfolioItemNumber": 9,
+    "header": "8_Bullet Beats (Unity bullet hell rhythm game)",
+    "category": "Scripts",
+    "description": ""
+  }
+]
